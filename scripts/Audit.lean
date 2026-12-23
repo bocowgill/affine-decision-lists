@@ -1,0 +1,16 @@
+module
+
+
+import Solution
+
+#print axioms AffineDecisionLists.quadratic_lower_bound
+#print axioms AffineDecisionLists.covering_quadratic_lower_bound
+#print axioms AffineDecisionLists.spanning_quadratic_lower_bound
+#print axioms AffineDecisionLists.affine_quadratic_lower_bound
+#print axioms AffineDecisionLists.xorDistance_spec
+#print axioms AffineDecisionLists.xorDistance_min
+#print axioms AffineDecisionLists.mean_failed_cost
+#print axioms AffineDecisionLists.list_program
+#print axioms AffineDecisionLists.approx_degree
+#print axioms AffineDecisionLists.positive_witness_bound
+#print axioms AffineDecisionLists.negative_witness_bound

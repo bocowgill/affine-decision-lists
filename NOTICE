@@ -1,0 +1,5 @@
+Copyright 2026 Bo Cowgill.
+
+Lean formalization prepared using OpenAI Codex. The mathematical proof
+uses established span-program, reflection, and polynomial techniques.
+See research-note.md, novelty-audit.md and source-provenance.json.

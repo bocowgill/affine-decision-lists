@@ -1,0 +1,24 @@
+{
+  "upstream_repository": "bocowgill-collaborations/chess-perfect-play",
+  "historical_checkpoint": "328db30d888563f2e4267195108bc0e5300bd9dd",
+  "source_artifacts": [
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-nov06/variable-time-obstruction.md",
+      "sha256": "ef53c4b23d67e997b813d90b39403a2cd21dac282be57fc8703ea72dc305e2cc"
+    },
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-nov06/quadratic-review.md",
+      "sha256": "63d097c4c9919ca5a2ddc7eec0fbf81e771eb6caa841086add9a927eac323280"
+    },
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-nov06/quadratic-novelty.md",
+      "sha256": "50369987846b59c337ce1420a1f9a649456bc7e82f9fdb25c07d30adfec279a9"
+    },
+    {
+      "path": "workstreams/W005-theoretical-compression/continuation-nov06/report.md",
+      "sha256": "b887c86873022b47322de7b1e6e0afc03c06bc95d73e5f727a34ffc1ccc7a096"
+    }
+  ],
+  "relationship": "The local standalone formalization of the November 6 unrestricted quadratic affine-list bound. The new direct real reflection argument replaces the original external promise-formula and polynomial theorem invocations. All proof modules are new to the standalone development. The historical sources remain unchanged.",
+  "scope": "Actual indexed dictionary rows, arbitrary affine offsets, covering first-match conjunction lists, all rules counted; explicit constant 1/65536. No chess-root or proof-system lower bound is included."
+}

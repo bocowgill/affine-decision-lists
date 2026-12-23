@@ -1,0 +1,195 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: v0.4
+project:
+  name: A quadratic lower bound for affine conjunction decision lists
+  description: >
+    Fix an indexed dictionary of binary affine features with spanning linear parts
+    on a finite binary vector space, and a nonzero target parity p. Let rho be the
+    minimum number of actual dictionary labels whose linear parts XOR to p.
+    Every covering first-match list of conjunctions of feature literals that
+    computes the target has length at least rho squared divided by 65536,
+    counting every rule including the final default. There is no test-width,
+    independence-across-tests, or regular-matroid hypothesis. The proof normalizes
+    each consistent test to independent actual rows, constructs weighted primal
+    and dual real subspace witnesses, controls their mean squared energy by a
+    coordinate-toggle identity, and averages a product of orthogonal reflections.
+    A telescoping displacement bound gives a low-degree approximation and
+    Fourier orthogonality yields the lower bound. The complete argument is
+    formalized using finite-dimensional real linear algebra.
+  authors:
+  - Bo Cowgill
+  responsible_maintainers:
+  - Bo Cowgill
+  license: Apache-2.0
+classification:
+  arxiv:
+  - cs.CC
+  - cs.DM
+  - math.CO
+  - cs.LO
+  msc2020:
+  - 68Q17
+  - 68Q12
+  - 68Q25
+  - 94B05
+  - 42C10
+sources:
+- title: A quadratic lower bound for affine conjunction decision lists
+  authors:
+  - Bo Cowgill
+  type: original-proof
+  relationship: other
+  location: research-note.md and historical W005 artifacts pinned in source-provenance.json
+  note: >
+    Standalone formalization of the November 6 unrestricted quadratic affine-list
+    lower bound. The formal argument uses an explicit constant and replaces the
+    original quantum-query theorem invocation with a real reflection averaging proof.
+    Literature priority remains unconfirmed.
+- title: Reflections for quantum query algorithms
+  authors:
+  - Ben W. Reichardt
+  id: https://arxiv.org/abs/1005.1601
+  type: paper
+  relationship: background
+  location: Section 2 and Lemma 3.4
+  note: Antecedent for the fixed and input-dependent reflections and witness estimates.
+- title: Quantum Algorithms for Graph Connectivity and Formula Evaluation
+  authors:
+  - Stacey Jeffery
+  - Shelby Kimmel
+  id: https://doi.org/10.22331/q-2017-08-17-26
+  type: paper
+  relationship: background
+  location: Claim 5, Theorem 15, Claim 17
+  note: Weighted formula and primal/dual resistance framework underlying the list construction.
+- title: Quantum Lower Bounds by Polynomials
+  authors:
+  - Robert Beals
+  - Harry Buhrman
+  - Richard Cleve
+  - Michele Mosca
+  - Ronald de Wolf
+  id: https://arxiv.org/abs/quant-ph/9802049
+  type: paper
+  relationship: background
+  location: Lemmas 4.1 and 4.2
+  note: Established amplitude and squared-norm polynomial method.
+- title: Quantum algorithms and approximating polynomials for composed functions with shared inputs
+  authors:
+  - Mark Bun
+  - Robin Kothari
+  - Justin Thaler
+  id: https://arxiv.org/abs/1809.02254
+  type: paper
+  relationship: background
+  location: Theorems 1 and 2, Section 6
+  note: Shared-input composition and polynomial substitution under different complexity parameters.
+- title: Formula Lower Bounds via the Quantum Method
+  authors:
+  - Avishay Tal
+  id: https://www.ias.edu/sites/default/files/math/csdm/16-17/TalSTOC2017.pdf
+  type: paper
+  relationship: background
+  location: Theorem 1.1 and proof of Lemma 5.7
+  note: Approximation and correlation method for formula size.
+- title: Shrinkage of Decision Lists and DNF Formulas
+  authors:
+  - Benjamin Rossman
+  id: https://doi.org/10.4230/LIPIcs.ITCS.2021.70
+  type: paper
+  relationship: background
+  location: Main shrinkage theorem
+  note: Ordinary Boolean coordinate restrictions and decision-list size.
+- title: Subspace-Invariant AC0 Formulas
+  authors:
+  - Benjamin Rossman
+  id: https://www.math.utoronto.ca/rossman/invariant.pdf
+  type: paper
+  relationship: background
+  location: Theorem 1.1 and Lemma 4.1
+  note: Related subspace-coset separation for depth-two and syntactically invariant formulas.
+- title: Proof Complexity of Resolution-based QBF Calculi
+  authors:
+  - Olaf Beyersdorff
+  - Leroy Chew
+  - Mikoláš Janota
+  id: https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.STACS.2015.76
+  type: paper
+  relationship: background
+  location: Section 4 and strategy extraction
+  note: Motivating restricted QBF strategy-extraction setting.
+- title: Extension Variables in QBF Resolution
+  authors:
+  - Olaf Beyersdorff
+  - Leroy Chew
+  - Mikoláš Janota
+  id: https://cdn.aaai.org/ocs/ws/ws0197/12612-57446-1-PB.pdf
+  type: paper
+  relationship: background
+  location: Theorems 3 and 6
+  note: Distinguishes extension systems with different permitted strategy representations.
+status:
+  scope: >
+    All four compared theorems concern conjunction decision-list rule count. The distance is
+    the minimum length of a word of actual dictionary labels with the prescribed XOR.
+    Spanning ensures that the natural infimum is attained. Offsets and redundant or
+    inconsistent tests are allowed. The general theorem also permits an infinite indexed
+    dictionary because the lists and their tests are finite. No complexity claim for
+    arbitrary circuits, fixed-calculus proofs, unrestricted extension systems, or game values
+    is made. No optimal constant or tight growth rate is asserted.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: AffineDecisionLists.quadratic_lower_bound
+    file: AffineDecisionLists/LowerBound.lean
+    sorry_count: 0
+    axioms: [propext, Classical.choice, Quot.sound]
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AffineDecisionLists.covering_quadratic_lower_bound
+    file: AffineDecisionLists/LowerBound.lean
+    sorry_count: 0
+    axioms: [propext, Classical.choice, Quot.sound]
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AffineDecisionLists.spanning_quadratic_lower_bound
+    file: AffineDecisionLists/LowerBound.lean
+    sorry_count: 0
+    axioms: [propext, Classical.choice, Quot.sound]
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: AffineDecisionLists.affine_quadratic_lower_bound
+    file: AffineDecisionLists/Affine.lean
+    sorry_count: 0
+    axioms: [propext, Classical.choice, Quot.sound]
+    comparator_config: comparator.json
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Codex was used for the Lean formalization, statement extraction, literature checking and local verification.
+  notes: Complete local proof-body axiom audit and Comparator replay with Lean, con-ron and NanoDa are recorded in verification/REPORT.md.
+fidelity:
+  divergences: >
+    Compared to the November 6 paper bound, the standalone proof gives a numerical constant
+    and a self-contained real reflection argument. The finite input expectation is represented
+    by unnormalized finite sums. Literal equality with arbitrary affine offsets is explicit.
+    The theorem counts all raw rules including the final covering rule. There are no imported
+    assumptions of a quantum or proof-complexity theorem. See source-provenance.json.
+review:
+  status: author-reviewed
+  reviewers:
+  - Bo Cowgill (responsible author and maintainer)
+  - OpenAI Codex (formalization and local assessment)
+  - OpenAI Codex (fresh-context mathematical referee)
+  notes: >
+    The complete subspace and reflection paper argument was independently criticized in fresh
+    context and received a scoped pass. The final formal statements and definitions were
+    compared locally and the full checked proof audited. Bo Cowgill confirmed his review
+    of this standalone result and his responsibility as author and maintainer.
+acknowledgements: We acknowledge the authors of the cited works and the Lean and Mathlib contributors.

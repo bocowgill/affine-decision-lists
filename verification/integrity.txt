@@ -1,0 +1,10 @@
+PASS Lean module headers, source length limits, whitespace, Challenge-only theorem holes.
+PASS exact statement AffineDecisionLists.quadratic_lower_bound
+PASS exact statement AffineDecisionLists.covering_quadratic_lower_bound
+PASS exact statement AffineDecisionLists.spanning_quadratic_lower_bound
+PASS exact statement AffineDecisionLists.affine_quadratic_lower_bound
+PASS historical source unchanged workstreams/W005-theoretical-compression/continuation-nov06/variable-time-obstruction.md
+PASS historical source unchanged workstreams/W005-theoretical-compression/continuation-nov06/quadratic-review.md
+PASS historical source unchanged workstreams/W005-theoretical-compression/continuation-nov06/quadratic-novelty.md
+PASS historical source unchanged workstreams/W005-theoretical-compression/continuation-nov06/report.md
+PASS scoped source provenance.

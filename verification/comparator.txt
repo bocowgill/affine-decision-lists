@@ -1,0 +1,19 @@
+Local working directory: /var/folders/x0/yprf51qx0bnfqznnx840nwbw0000gn/T//affine-list-comparator.uVLeZI
+Build completed successfully (9056 jobs).
+⚠ [9047/9048] Replayed Challenge
+warning: Challenge.lean:66:8: declaration uses `sorry`
+warning: Challenge.lean:72:8: declaration uses `sorry`
+warning: Challenge.lean:78:8: declaration uses `sorry`
+warning: Challenge.lean:86:8: declaration uses `sorry`
+Build completed successfully (9048 jobs).
+58a560781bc1c5e066bd1a2a21802940f3c81e153f842feacbdd30e75cf5b057  /var/folders/x0/yprf51qx0bnfqznnx840nwbw0000gn/T//affine-list-comparator.uVLeZI/challenge.ndjson
+31dadf35d582b31f653751bf71f7925a8075058a7252915077617f5adb93746d  /var/folders/x0/yprf51qx0bnfqznnx840nwbw0000gn/T//affine-list-comparator.uVLeZI/solution.ndjson
+WARNING: Sandbox disabled, this run is not trustworthy.
+Running con-ron kernel on solution
+con-ron: accepted 29091 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

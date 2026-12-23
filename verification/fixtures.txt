@@ -1,0 +1,2 @@
+PASS: lake env lean -DwarningAsError=true scripts/Fixtures.lean
+Exit code: 0. No Lean diagnostics.

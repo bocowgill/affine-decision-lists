@@ -27,7 +27,6 @@ classification:
   - cs.DM
   - math.CO
   - cs.LO
-  - econ.TH
   msc2020:
   - 68Q17
   - 68Q12
@@ -35,16 +34,21 @@ classification:
   - 94B05
   - 42C10
 sources:
-- title: A quadratic lower bound for affine conjunction decision lists
+- title: "November 6: a general quadratic affine-list lower bound"
   authors:
   - Bo Cowgill
-  type: original-proof
-  relationship: other
-  location: research-note.md and historical W005 artifacts pinned in source-provenance.json
+  id: https://github.com/bocowgill/affine-decision-lists/blob/8e305682ea27b9af4a6241888948a2c79ad6e393/source-provenance.json
+  type: research-note
+  relationship: adapts
+  location: >-
+    W005 report.md and variable-time-obstruction.md (November 6, 2026),
+    at checkpoint 328db30d888563f2e4267195108bc0e5300bd9dd.
   note: >
-    Standalone formalization of the November 6 unrestricted quadratic affine-list
-    lower bound. The formal argument uses an explicit constant and replaces the
-    original quantum-query theorem invocation with a real reflection averaging proof.
+    The November 6 notes present the same quadratic rule-count bound. The
+    linked provenance manifest records the source paths and their SHA-256
+    checksums. The Lean formalization gives the explicit constant 1/65536
+    and uses a direct proof by averaging real orthogonal reflections to
+    replace the earlier invocation of quantum-query results.
     Literature priority remains unconfirmed.
 - title: Reflections for quantum query algorithms
   authors:
